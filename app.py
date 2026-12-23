@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 from flask import Flask
 
@@ -16,3 +17,15 @@ def startupMsg():
 
 if __name__ == "__main__":
     app.run(debug=True)
+=======
+from flask import Flask
+ 
+app = Flask(__name__)
+ 
+@app.route("/")
+def welcome():
+    return "<h1><center>welcome to QSoftools</center></h1>"
+ 
+if __name__ == "__main__":
+    app.run(debug=True)
+>>>>>>> d7f1c67 (Initial commit)
